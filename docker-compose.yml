@@ -6,14 +6,14 @@ services:
       dockerfile: Dockerfile
     restart: unless-stopped
     environment:
-      MONGO_CONNECTION_STRING=mongodb+srv://endguin_admin:kFsRmUcK65qAiEKs@endguinind.xznlucf.mongodb.net/?appName=EndguinInd:
-      MONGO_DATABASE_NAME=EndguinDB:
-      AWS_ACCESS_KEY=AKIAUIK4BDMAZWLJPPOM:
-      AWS_SECRET_KEY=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:
-      AWS_REGION=ap-southeast-1:
-      AWS_BUCKET_NAME=aws-s3-endguin-project:
-      Authentication__Google__ClientId=1080958542400-hn9llc3g6mm8pgslmm6hclp7quoqegsf.apps.googleusercontent.com:
-      Authentication__Google__ClientSecret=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:
+      MONGO_CONNECTION_STRING=PLACE:
+      MONGO_DATABASE_NAME=:
+      AWS_ACCESS_KEY=:
+      AWS_SECRET_KEY=:
+      AWS_REGION=:
+      AWS_BUCKET_NAME=:
+      Authentication__Google__ClientId=:
+      Authentication__Google__ClientSecret=:
       TZ: Asia/Bangkok
     expose:
       - "8080"
